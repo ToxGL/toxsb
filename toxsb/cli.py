@@ -216,7 +216,7 @@ def _gen_local_status(spec: GenModelSpec) -> str:
 
 
 def _cmd_models() -> int:
-    print("=== ToxSB Model Family (Gen 1 .. Gen 4 · Zero-Forgetting SnowBall MoE) ===")
+    print("=== ToxSB Model Family (Gen 1 .. Gen 4) ===")
     header = (
         f"{'Alias':<6} {'Release':<17} {'Params':<7} {'Vision':<7} "
         f"{'VRAM INT4':<10} {'VRAM BF16':<10} {'Status':<16} {'Domain'}"
@@ -656,7 +656,7 @@ def _cmd_config(
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="toxsb",
-        description="ToxSB (SnowBall MoE) — fast cross-platform local OpenAI server for coding & agent harnesses.",
+        description="ToxSB: fast cross-platform local OpenAI server for coding & agent harnesses.",
     )
     sub = parser.add_subparsers(dest="command")
 

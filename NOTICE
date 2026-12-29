@@ -1,5 +1,5 @@
-ToxSB (SnowBall MoE)
-Copyright 2026 ToxGL — ToxSB Author
+ToxSB
+Copyright 2026 ToxGL
 
 This product is licensed under the Apache License, Version 2.0 (see LICENSE).
 
@@ -7,8 +7,8 @@ Third-Party Model & Software Attribution:
 - Base Model: Qwen/Qwen3.5-4B (Alibaba Cloud / Qwen Team),
   available at https://huggingface.co/Qwen/Qwen3.5-4B,
   licensed under the Apache License, Version 2.0.
-  ToxSB Gen 1 .. Gen 4 models preserve the cryptographically frozen base trunk
-  of Qwen/Qwen3.5-4B and add modular SnowBall MoE experts and causal state routers.
+  ToxSB Gen 1 .. Gen 4 models are derived from Qwen/Qwen3.5-4B with modified
+  model files and additional weights.
 
 Name Policy:
 - The name "ToxSB" is reserved for official releases by ToxGL.
